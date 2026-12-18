@@ -2,6 +2,8 @@
 
 **Now live worldwide.**
 
+🚀 We are live on [Product Hunt](https://www.producthunt.com/products/agi-one-realtime?launch=agi-one) today. Come take a look and leave a comment.
+
 Real-time voice conversations for your app. It listens while the user talks, answers with an expressive voice, and stops the moment the user interrupts. Users can change the subject or switch languages mid-conversation, and it follows them. It also supports tool calls and image input.
 
 **Talk to it free for 1 minute in your browser, no sign-up:** [realtime.agioneos.com/playground](https://realtime.agioneos.com/playground?ref=gh)
