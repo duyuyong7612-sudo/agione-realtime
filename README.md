@@ -26,7 +26,7 @@ One price per connected minute, billed per second. No separate token charges.
 
 | Model | Good for | Voices and languages | Price per minute |
 |---|---|---|---|
-| **Max** `agione-realtime-1-max` | Questions where the answer has to be right. High reasoning on every answer, included in the price | One voice, tuned for English and Chinese | $0.049 |
+| **Max** `agione-realtime-1-max` | Flagship, on the TwinCortex architecture: one cortex reacts, the other reasons in depth. High reasoning on every answer, included in the price | One voice, tuned for English and Chinese | $0.065 |
 | **Pro** `agione-realtime-1-pro` | Conversations that should feel human | 23 voices, speaks 39 languages | $0.02 until January 8, 2027, then $0.025 |
 | **Core** `agione-realtime-1-core` | Quick back-and-forth | 23 voices, speaks 40 languages | $0.018 |
 | **Go** `agione-realtime-1-go` | High volume, simple conversations | A male and a female voice, speaks 35 languages | $0.01 |
