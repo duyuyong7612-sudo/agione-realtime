@@ -2,7 +2,7 @@
 
 **Now live worldwide.**
 
-🚀 We are live on [Product Hunt](https://www.producthunt.com/products/agi-one-realtime?launch=agi-one) today. Come take a look and leave a comment.
+**New: Max.** Hybrid architecture with high reasoning: it reacts right away, then thinks before it answers. [See pricing](https://realtime.agioneos.com/pricing?ref=gh-max)
 
 Real-time voice conversations for your app. It listens while the user talks, answers with an expressive voice, and stops the moment the user interrupts. Users can change the subject or switch languages mid-conversation, and it follows them. It also supports tool calls and image input.
 
@@ -16,13 +16,22 @@ Compatible with the OpenAI Realtime API: use the official OpenAI SDK and change 
 
 - **Interrupt any time.** Talk over a reply and it stops and listens.
 - **Natural turn-taking.** It waits until the user has finished a thought, then answers.
-- **Expressive voice.** 30 voices across 11 languages; replies follow the language the user speaks.
-- **Tool calls and images.** Let it call your functions mid-conversation, and send it images.
+- **Expressive voice.** 23 selectable voices on Pro and Core. It understands 39 languages, and replies follow the language the user speaks.
+- **Tool calls and images.** Let it call your functions mid-conversation. Pro and Core also take images.
 - **Browser and server.** Connect straight from the browser over WebRTC, or from your server over WebSocket.
 
-## Pricing
+## Models and pricing
 
-**$0.04 per minute, billed per second.** One rate, with no separate token charges. Your first top-up comes with a $1 sign-up gift.
+One price per connected minute, billed per second. No separate token charges.
+
+| Model | Good for | Voices and languages | Price per minute |
+|---|---|---|---|
+| **Max** `agione-realtime-1-max` | Questions where the answer has to be right. High reasoning on every answer, included in the price | One voice, tuned for English and Chinese | $0.049 |
+| **Pro** `agione-realtime-1-pro` | Conversations that should feel human | 23 voices, speaks 39 languages | $0.02 until January 8, 2027, then $0.025 |
+| **Core** `agione-realtime-1-core` | Quick back-and-forth | 23 voices, speaks 40 languages | $0.018 |
+| **Go** `agione-realtime-1-go` | High volume, simple conversations | A male and a female voice, speaks 35 languages | $0.01 |
+
+Same API and events for all four: change the model name to switch. Your first top-up comes with a $1 sign-up gift.
 
 ## Get started
 
@@ -34,7 +43,7 @@ Compatible with the OpenAI Realtime API: use the official OpenAI SDK and change 
 
 ## Voices and languages
 
-30 voices across American and British English, Chinese, Spanish, Portuguese, French, German, Japanese, Korean, Hindi, Arabic and Italian.
+Hear every voice and see the full language list on the [voices page](https://realtime.agioneos.com/voices?ref=gh).
 
 ## Privacy
 
@@ -49,7 +58,7 @@ No. The [playground](https://realtime.agioneos.com/playground?ref=gh) gives ever
 Yes. Change the base URL and API key; the [docs](https://realtime.agioneos.com/docs?ref=gh) show how.
 
 **How is it billed?**
-Per second of connected time, at $0.04 per minute, from your prepaid balance. There are no separate token charges.
+Per second of connected time, at the rate of the model you use, from your prepaid balance. There are no separate token charges.
 
 **Is the code open source?**
 No. This repository is an introduction only. The service itself is closed source.
